@@ -12,7 +12,7 @@ If you're in the market for a new electric scooter, it's important to do some re
 
 **The kick scooter** - Similar to traditional skateboards, these models come from either side and allow riders to get on and off quickly because they only have two wheels. They are also more portable than other models.
 
-**The standee** - This style is similar to the seated ride, but offers a taller platform in back for riders who want to stand while riding. It's best used by people who need better stability or balance. In [https://scooterguider.com/](scooterguider) we explain more about the best scooter that helps to choose the right one to keep balance.
+**The standee** - This style is similar to the seated ride, but offers a taller platform in back for riders who want to stand while riding. It's best used by people who need better stability or balance. In [scooterguider](https://scooterguider.com/) we explain more about the best scooter that helps to choose the right one to keep balance.
 
 It is important that you keep all these different styles of electric scooters in mind when beginning your search so that you can find one which will fit what you're looking for!
 
